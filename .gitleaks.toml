@@ -1,0 +1,4 @@
+title = "lista-da-escola"
+
+[extend]
+useDefault = true

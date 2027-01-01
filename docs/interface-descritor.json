@@ -1,0 +1,28 @@
+{
+  "projeto": "lista-da-escola",
+  "tipo": "jogo de montar a lista escolar item a item",
+  "arquetipo": "folha de caderno pautado com capa lateral azul lousa, folha da lista, calculadora e etiquetas de preço",
+  "layout": "capa azul lousa fixa a esquerda com marca e indice 01 02 03; folha pautada a direita com folha da lista, calculadora e etiquetas; no item, placar em visor, conferencias no papel e tres botoes fisicos em linha; itens e historico em caderno pautado",
+  "paleta": [
+    "#eef3fa",
+    "#16283f",
+    "#173a5e",
+    "#0f2742",
+    "#b9c9dd",
+    "#b3261e",
+    "#f2c230"
+  ],
+  "tipografia": [
+    "Archivo Variable",
+    "JetBrains Mono Variable"
+  ],
+  "movimento": "etiqueta desliza ao passar o mouse, botao fisico afunda ao apertar, recado de retorno entra contido; movimento reduzido respeitado",
+  "objetoAssinatura": "calculadora azul sobre folha de caderno pautado, com folha da lista, visor mono e botoes fisicos de decisao",
+  "antiReferencias": [
+    "alto-risco-ou-nao e o molde caixa de heroi com abas, tres cartoes de veredito e botoes de sessao",
+    "caixa de mensagens",
+    "molde documental",
+    "dashboard de cards",
+    "paleta Armadaine"
+  ]
+}

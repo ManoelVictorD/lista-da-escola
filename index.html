@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Jogo da lista escolar: a mesma lista custa de R$ 247,32 a R$ 631,25. Aceite, questione item coletivo ou troque de loja. Fonte Procon-RJ, dezembro/2026."
+    />
+    <!-- design-lint-allow: theme-color do navegador, fora do CSS -->
+    <meta name="theme-color" content="#173a5e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lista da Escola: de R$ 247 a R$ 631 na mesma lista, item a item" />
+    <meta property="og:description" content="Itens da lista escolar: aceitar, questionar a escola ou trocar de loja, com a Lei 12.886/2013 em cada decisão." />
+    <meta property="og:url" content="https://manoelvictord.github.io/lista-da-escola/" />
+    <meta property="og:image" content="https://manoelvictord.github.io/lista-da-escola/screenshots/jogo-desktop.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Lista da Escola",
+        "url": "https://manoelvictord.github.io/lista-da-escola/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "pt-BR",
+        "description": "Jogo da lista escolar: aceite, questione item coletivo ou troque de loja, com economia item a item.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Lista da Escola: de R$ 247 a R$ 631 na mesma lista, item a item</title>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o jogo</a>
+    <div id="app" data-estado="carregando" aria-busy="true">
+      <p class="carregando-texto" role="status">
+        Carregando a folha da lista...
+      </p>
+    </div>
+    <noscript>
+      <p>
+        Este jogo precisa de JavaScript para jogar os itens. Sem ele, leia o resumo no README do repositório: Procon-RJ, dezembro/2026, mesma lista de 23 itens entre R$ 247,32 e R$ 631,25. Item coletivo não se exige, pela Lei 12.886/2013.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

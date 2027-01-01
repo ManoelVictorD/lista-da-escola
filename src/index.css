@@ -1,0 +1,13 @@
+/* Lista da Escola: folha de entrada. As regras vivem em
+   src/styles/, um arquivo por responsabilidade, importados na
+   ordem exata da cascata original (extração do monolito de 979
+   linhas reprovado em higiene-codigo-limpo, auditoria de
+   2026-12-22). Mudar a ordem dos imports muda a cascata. */
+@layer tokens, casca, folha, calculadora, placar, recado, responsivo;
+@import "./styles/fontes-tokens.css" layer(tokens);
+@import "./styles/casca.css" layer(casca);
+@import "./styles/folha-folha-lista.css" layer(folha);
+@import "./styles/calculadora-cupons.css" layer(calculadora);
+@import "./styles/placar-decisoes.css" layer(placar);
+@import "./styles/recado-caderno.css" layer(recado);
+@import "./styles/responsivo.css" layer(responsivo);

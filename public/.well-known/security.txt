@@ -1,0 +1,5 @@
+Contact: https://github.com/ManoelVictorD/lista-da-escola/security/advisories/new
+Expires: 2027-12-21T23:59:59-03:00
+Preferred-Languages: pt-BR, en
+Canonical: https://manoelvictord.github.io/lista-da-escola/.well-known/security.txt
+Policy: https://github.com/ManoelVictorD/lista-da-escola/blob/main/SECURITY.md

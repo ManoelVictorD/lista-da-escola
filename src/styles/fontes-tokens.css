@@ -1,0 +1,148 @@
+/* Lista da Escola: turno no caixa, vista de cima da folha.
+   Trilho lateral, calculadora como objeto central, folha-lista serrilhado,
+   cupons de turno, teclas físicas e caderno-itens. Sem caixa de herói,
+   sem abas e sem grade de cartões de veredito. */
+
+@font-face {
+  font-family: "Archivo Variable";
+  src: url("../../node_modules/@fontsource-variable/archivo/files/archivo-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono Variable";
+  src: url("../../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Tokens versionados (baseline A92): noite de feira em dezembro sobre
+   a folha do caixa. Ameixa do capa, mostarda das luzinhas, papel de
+   folha-lista térmico e as três cores de estado das teclas. Nenhuma cor da
+   paleta Armadaine. */
+:root {
+  --papel: #eef3fa;
+  --papel-claro: #ffffff;
+  --papel-sombra: #d7e3f2;
+  --tinta: #16283f;
+  --tinta-suave: #40566e;
+  --ameixa: #173a5e;
+  --ameixa-escura: #0f2742;
+  --ameixa-clara: #2f5f8f;
+  --recusar: #b3261e;
+  --recusar-escuro: #7e1a14;
+  --conferir: #8a5a00;
+  --pagar: #14663c;
+  --pagar-escuro: #0c4a2b;
+  --linha: #b9c9dd;
+  --foco: #b3261e;
+  --mostarda: #d9a400;
+  --mostarda-clara: #f2c230;
+  --visor-fundo: #10231c;
+  --visor-texto: #b7f0b1;
+  --visor-apagado: #7fae84;
+  --calculadora-corpo: #1f3a5f;
+  --calculadora-borda: #12283f;
+  --tecla-papel: #e3edf8;
+  --sombra-folha: rgb(15 39 66 / 0.28);
+  --sombra-papel: rgb(15 39 66 / 0.18);
+  --fonte-titulo: "Archivo Variable", "Archivo", sans-serif;
+  --fonte-texto: "Archivo Variable", "Archivo", sans-serif;
+  --fonte-folha-lista: "JetBrains Mono Variable", "JetBrains Mono", monospace;
+  --peso-normal: 400;
+  --peso-medio: 600;
+  --peso-forte: 800;
+  --peso-maximo: 900;
+  --texto-base: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  --texto-miudo: 0.85rem;
+  --texto-menor: 0.92rem;
+  --texto-maior: 1.12rem;
+  --titulo-marca: clamp(1.9rem, 3vw, 2.55rem);
+  --titulo-folha-lista: clamp(1.55rem, 3.2vw, 2.3rem);
+  --titulo-caderno: clamp(1.7rem, 3.6vw, 2.5rem);
+  --titulo-tamanhos: clamp(1.4rem, 2.6vw, 1.9rem);
+  --visor-valor: clamp(1.25rem, 3.4vw, 1.8rem);
+  --fim-numero: clamp(1.8rem, 5vw, 2.8rem);
+  --linha-texto: 1.55;
+  --linha-titulo: 1.05;
+  --espaco-0: 0.25rem;
+  --espaco-1: 0.5rem;
+  --espaco-2: 1rem;
+  --espaco-3: 1.5rem;
+  --espaco-4: 2.5rem;
+  --espaco-5: 4rem;
+  --raio-papel: 0.25rem;
+  --raio-cupom: 0.625rem;
+  --raio-calculadora: 1.75rem;
+  --raio-tecla: 0.875rem;
+  --alvo: 44px;
+  --alvo-campo: 48px;
+  --alvo-tecla: 72px;
+  --capa-largura: 20rem;
+  --folha-calculadora: 34rem;
+  --folha-fim-largura: 46rem;
+  --icone-largura: 3rem;
+  --led-tamanho: 0.75rem;
+  --altura-tela: 100dvh;
+  --altura-palco: 24rem;
+  --largura-busca: 16rem;
+  --progresso-largura: 10rem;
+  --progresso-altura: 1rem;
+  --marca-caixa: 1.5rem;
+  --fora-da-tela: -9999px;
+  --letra-aberta: 0.12em;
+  --letra-carimbo: 0.08em;
+  --letra-codigo: 0.18em;
+  --folha-largura: 76rem;
+  --caderno-largura: 62rem;
+  --raio-pilula: 999px;
+  --borda-marca: 4px;
+  --borda-recado: 8px;
+  --borda-fina: 2px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--fonte-texto);
+  font-size: var(--texto-base);
+  line-height: var(--linha-texto);
+}
+
+.pular {
+  position: absolute;
+  left: var(--fora-da-tela);
+  top: 0;
+  background: var(--ameixa);
+  color: var(--papel-claro);
+  padding: var(--espaco-1) var(--espaco-2);
+  z-index: 10;
+}
+
+.pular:focus {
+  left: var(--espaco-1);
+  top: var(--espaco-1);
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.carregando-texto {
+  text-align: center;
+  padding: var(--espaco-4) var(--espaco-2);
+  font-family: var(--fonte-folha-lista);
+  font-weight: var(--peso-forte);
+  letter-spacing: var(--letra-aberta);
+  text-transform: uppercase;
+}
+
