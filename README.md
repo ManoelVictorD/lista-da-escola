@@ -33,3 +33,14 @@ Tripwire de deteccao (A49): https://canarytokens.com/images/terms/static/fsvtdfy
 ## Licença
 
 MIT. Autor: Manoel Victor Duarte.
+
+## Matriz de testes (A65)
+
+A matriz de camadas de teste deste jogo está em `docs/MATRIZ-TESTES.md`:
+unidade, interface, cobertura com ratchet, mutação, fuzz, propriedade,
+acessibilidade com axe, regressão visual, console silencioso, matriz de
+aparelhos, performance, frescor, lint e tipos, SAST, segredo, dependência,
+DAST, supply chain, adversarial, E2E e rollback, cada camada com
+ferramenta real e comando. Camada sem superfície (contrato de dados,
+falha de rede, API sombra, firmware e HIL) está marcada N/A com o motivo
+na própria matriz, sem GAP escondido.
