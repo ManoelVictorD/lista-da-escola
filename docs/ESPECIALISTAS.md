@@ -150,3 +150,7 @@ ESP-11 N/A: sem servidor nem rota que mude estado, nada para
 adulterar método. ESP-12 N/A: nenhuma vulnerabilidade confirmada
 própria no histórico nem no SECURITY.md até esta base.
 Sem declaração de conformidade integral da frota.
+
+## ESP-01 Produto: passada de 02/01/2027
+
+Veredito ESP-01: PASSA nesta passada, amarrado ao HEAD base `9875a7cffd9c3b9ef1083ff5635deb3bf51b3aa5` relido no remoto antes da edição e ao commit filho direto desta passada, que contém este registro; o HEAD final publicado e o CI são conferidos no relatório do grupo A da passada de 02/01/2027 às 06:15. Aplicado em `docs/PRODUTO.md`, preservando tudo o que existia, o que faltava neste repo para fechar as catorze práticas ESP-01: análise conjunta de escolha com atributos, níveis e tarefas declarados antes de qualquer coleta, priorização MoSCoW amarrada ao prazo fixo do produto, pontuação RICE de iniciativas reais com Reach, Impact, Confidence e Effort declarados como estimativa de planejamento, fórmula, ordenação resultante e limiar de corte, OKR com objetivo qualitativo e resultados-chave mensuráveis com linha de base honesta do estado atual verificável e meta, e mapeamento de histórias do usuário com espinha dorsal, esqueleto andante e fatias seguintes na ordem da jornada. Nenhum cliente, demanda, usuário ou métrica inventado como fato. Vereditos existentes das demais disciplinas preservados sem alteração.
